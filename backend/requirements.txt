@@ -1,0 +1,9 @@
+flask
+flask-cors
+python-dotenv
+sentence-transformers
+faiss-cpu
+numpy
+pydantic
+requests
+gunicorn
