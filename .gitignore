@@ -47,7 +47,9 @@ dist/
 data/
 *.db
 *.sqlite
-*.json
+# Ignore general data JSON but allow config JSON
+backend/documents.json
+data/*.json
 
 # Environment variables
 .env
